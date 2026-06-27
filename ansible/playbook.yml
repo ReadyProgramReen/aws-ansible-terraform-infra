@@ -1,0 +1,23 @@
+---
+# This playbook installs and starts NGINX on all web servers
+# Run with: ansible-playbook -i inventory.ini playbook.yml
+
+- name: Install and start NGINX on web servers
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Update apt package cache
+      apt:
+        update_cache: yes
+
+    - name: Install NGINX
+      apt:
+        name: nginx
+        state: present
+
+    - name: Start and enable NGINX service
+      service:
+        name: nginx
+        state: started
+        enabled: yes

@@ -14,3 +14,6 @@ terraform.tfvars
 
 # OS artifacts
 .DS_Store
+
+# Real inventory file contains live infrastructure IPs
+ansible/inventory.ini

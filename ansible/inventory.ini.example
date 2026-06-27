@@ -1,0 +1,5 @@
+# Defines the group of web servers Ansible will manage
+[webservers]
+<WEB_SERVER_1_IP> ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/ansible-key.pem
+<WEB_SERVER_2_IP> ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/ansible-key.pem
+<WEB_SERVER_3_IP> ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/ansible-key.pem
